@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI TestGen Selenium POC</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<div class="container">
+    <h1>AI TestGen Selenium POC</h1>
+    <p>Upload a flow artifact, generate Selenium tests, and run them.</p>
+
+    <section>
+        <h2>1. Upload File</h2>
+        <form id="uploadForm">
+            <input type="file" id="fileInput" name="file" required />
+            <button type="submit">Upload</button>
+        </form>
+        <pre id="uploadResult"></pre>
+    </section>
+
+    <section>
+        <h2>2. Generate Tests</h2>
+        <button id="generateBtn" disabled>Generate from Uploaded File</button>
+        <pre id="generateResult"></pre>
+    </section>
+
+    <section>
+        <h2>3. Run Generated Tests</h2>
+        <button id="runBtn" disabled>Run Tests (pytest + Selenium)</button>
+        <pre id="runResult"></pre>
+    </section>
+</div>
+<script src="/static/main.js"></script>
+</body>
+</html>

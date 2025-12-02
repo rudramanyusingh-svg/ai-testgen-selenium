@@ -1,0 +1,20 @@
+# Python
+*.pyc
+__pycache__/
+
+# Virtual env
+backend/.venv/
+
+# Cache
+backend/.pytest_cache/
+
+# Generated test files
+backend/tests/generated/
+
+# Uploaded user files
+backend/data/uploads/
+
+# MacOS
+.DS_Store
+
+
